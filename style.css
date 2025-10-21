@@ -113,3 +113,19 @@ main {
 .interests {
     padding-bottom: 25px;
 }
+
+footer {
+    background-color: #161619;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
+}
+footer a {
+    color: #FFFFFF;
+    margin: 0px 10px;
+    text-decoration: none;
+    font-size: .7rem;
+}
