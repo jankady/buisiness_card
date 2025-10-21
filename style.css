@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #23252C;
+}
+
+#root {
+    margin: 15px;
+    width: 350px;
+    /*border: 2px solid #FFFFFF;*/
+    background-color: #1A1B21;
+    color: #FFFFFF;
+
+
+}
+
+main {
+    text-align: center;
+}
+
+.photo {
+    align-content: center;
+    /*border: 10px solid red;*/
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    display: block;
+    margin: auto;
+
+}
+
+.name {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+
+}
+
+.name h1 {
+    font-size: 40px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.name p:nth-child(2) {
+    color: #e6771f;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.sharelink a {
+    color: #aeabab;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-decoration: none;
+}
+.sharelink a:hover {
+    text-decoration: underline;
+    /*color: #FFFFFF;*/
+}
+
+.email_button .button {
+    background-color: white;
+    width: 80%;
+    border-radius: 7px;
+    padding: 8px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-top: 18px;
+    color: #474646;
+    font-weight: bold;
+    vertical-align: middle;
+
+}
+.email_button .button span {
+    vertical-align: middle;
+
+    /*border: 1px solid red ;*/
+}
+.material-symbols-outlined {
+    margin-right: 10px;
+    padding-bottom: 1px;
+    font-size: 0.4rem;
+
+}
+
+.about h2, .interests h2 {
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.about p, .interests p {
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    line-height: 1.5rem;
+    font-size: 0.9rem;
+    color: #e1dddd;
+}
+
+.interests {
+    padding-bottom: 25px;
+}
